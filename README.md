@@ -1,5 +1,9 @@
 # omahosts
 
+[![Version](https://img.shields.io/github/manifest-json/v/gigerit/omahosts?style=for-the-badge)](https://github.com/gigerit/omahosts/blob/main/manifest.json)
+[![GitHub Tests Action Status](https://img.shields.io/github/actions/workflow/status/gigerit/omahosts/test.yml?branch=main&label=tests&style=for-the-badge)](https://github.com/gigerit/omahosts/actions?query=workflow%3ATests+branch%3Amain)
+[![GitHub Stars](https://img.shields.io/github/stars/gigerit/omahosts?style=for-the-badge)](https://github.com/gigerit/omahosts)
+
 Manage local hosts entries from the Omarchy top bar. Search, add, edit, delete, and toggle mappings without opening a terminal.
 
 omahosts follows your Omarchy theme and uses its native popup, controls, keyboard navigation, and authentication dialog. It edits `/etc/hosts`, including existing mappings and commented-out entries. Each row is one IP address and one or more hostnames; switching a row toggles all its hostnames together.
